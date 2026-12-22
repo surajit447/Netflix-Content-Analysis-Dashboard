@@ -2,7 +2,7 @@
 
 An end-to-end data analytics project: raw Netflix catalog data is cleaned in **Microsoft Excel** and analysed in an interactive **Power BI** dashboard. The dashboard shows what Netflix offers (movies vs TV shows), when content was added, which countries and genres dominate, and who the content is rated for.
 
-![Dashboard overview](screenshots/dashboard_overview.png)
+![Dashboard overview](screenshots/powerbi_dashboard_ss.png)
 
 ---
 
@@ -98,7 +98,7 @@ Before cleaning, the data was audited with `COUNTA`, `COUNTBLANK` and a unique-I
 
 **Duplicate check:** Excel's **Remove Duplicates** tool found no duplicate values. The screenshot was taken before the garbled text was repaired.
 
-![Duplicate check in Excel](screenshots/excel_duplicate_check.png)
+![Duplicate check in Excel](screenshots/remove_duplicate_ss.png)
 
 ### 5.3 Cleaning steps performed
 
@@ -145,7 +145,7 @@ The cleaned Excel table was loaded into Power BI and three queries were created 
 
 Splitting genres and countries into their own tables lets a title that belongs to several genres or was made in several countries be counted correctly in each.
 
-![Power Query Editor](screenshots/power_query.png)
+![Power Query Editor](screenshots/work_on_powerquery_ss.png)
 
 ## 7. Step 3: Data Model & DAX
 
@@ -153,7 +153,7 @@ Splitting genres and countries into their own tables lets a title that belongs t
 
 `Netflix` is the main table. `Genres` and `Countries` connect to it through `show_id` (many-to-one).
 
-![Data model](screenshots/data_model.png)
+![Data model](screenshots/relational_model_ss.png)
 
 ### DAX measures
 
@@ -229,8 +229,6 @@ Netflix-Content-Analysis-Dashboard/
 └── README.md
 ```
 
-![Project folder](screenshots/project_folder.png)
-
 ## 12. How to Open the Project
 
 1. Install **Power BI Desktop** (free) and **Microsoft Excel**.
@@ -240,10 +238,14 @@ Netflix-Content-Analysis-Dashboard/
 
 ## 13. Screenshots
 
-### Dashboard in Power BI Desktop
-![Power BI report view](screenshots/powerbi_report_view.png)
+| Screenshot | Section |
+|---|---|
+| Dashboard | [Top of page](#netflix-content-analysis-dashboard) |
+| Duplicate check in Excel | [Data profiling](#52-data-profiling) |
+| Power Query | [Data preparation](#6-step-2-data-preparation-in-power-bi) |
+| Data model | [Data model & DAX](#7-step-3-data-model--dax) |
 
-The other screenshots appear next to the steps they illustrate: [duplicate check](#52-data-profiling), [Power Query](#6-step-2-data-preparation-in-power-bi), [data model](#7-step-3-data-model--dax) and [project folder](#11-project-structure).
+---
 
 ## 14. Learning Outcomes
 
