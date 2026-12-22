@@ -1,0 +1,6 @@
+{
+  "name": "Netflix Dark",
+  "dataColors": ["#E50914", "#F5F5F1", "#B20710", "#831010", "#564D4D", "#B3B3B3"],
+  "foreground": "#FFFFFF",
+  "tableAccent": "#E50914"
+}
